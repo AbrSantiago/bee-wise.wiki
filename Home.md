@@ -6,3 +6,7 @@
 ## Objetivo
 
 Bee-wise es una aplicación web interactiva inspirada en Duolingo, diseñada para aprender y practicar matemática avanzada de manera dinámica y progresiva.
+
+Backend-repo: https://github.com/AbrSantiago/bee-wise/tree/main/backend
+
+Frontend-repo: https://github.com/AbrSantiago/bee-wise/tree/main/frontend
