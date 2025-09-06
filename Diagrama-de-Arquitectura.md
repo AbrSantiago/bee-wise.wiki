@@ -1,8 +1,14 @@
-
-
 # Frontend
 
+## Pages
 
+### Practice.tsx
+
+`PracticePage` es un componente de React que renderiza ejercicios interactivos de una lección obtenida desde la API. Soporta dos tipos de preguntas: verdadero/falso y opción múltiple con arrastrar/soltar o clic. Gestiona el estado de la respuesta del usuario, feedback inmediato (correcto/incorrecto), animaciones de selección, reintentos de ejercicios fallidos y muestra un resumen al finalizar.
+
+### Home.tsx
+
+El componente `Home` es una vista principal de la aplicación que se encarga de mostrar una lista de lecciones disponibles. Al renderizarse, realiza una solicitud HTTP para obtener los datos desde el backend y los muestra utilizando el componente LessonPath, todo dentro de un layout general (MainLayout).
 
 
 # Backend
@@ -85,6 +91,10 @@ Se utiliza para indicar que una lección ya existe.
 Se utliza para indicar que una lección no existe.
 
 
-
 # PostgreSQL
 
+* Exercise - Contiene a los ejercicios cargados
+* Lesson - Contiene a las lecciones
+* MultipleChoiceExercise - Es una tabla que tiene ID de ejercicios que son multiple choice
+* MultipleChoiceExerciseOptions - Es una tabla que contiene las opciones de los ejercicios que son multiple choice
+* OpenExercise - Contiene los ID de los ejercicios que son de tipo OPEN
