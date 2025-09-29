@@ -1,5 +1,8 @@
 # Casos de uso
 
+<img width="836" height="535" alt="image" src="https://github.com/user-attachments/assets/5c68965f-dc55-494b-bc9a-827c3d300245" />
+
+
 ## Nuevos
 * Como _Usuario_ quiero tener funciones de autenticación de usuario
 
