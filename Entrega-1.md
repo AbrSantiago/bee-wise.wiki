@@ -1,1 +1,1 @@
-# Caso de uso
+# Casos de uso
