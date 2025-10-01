@@ -1,6 +1,6 @@
 # Casos de uso
 
-<img width="836" height="535" alt="image" src="https://github.com/user-attachments/assets/5c68965f-dc55-494b-bc9a-827c3d300245" />
+<img width="806" height="575" alt="image" src="https://github.com/user-attachments/assets/22188380-5e11-4e66-af30-6da4cc55f8b3" />
 
 
 ## Nuevos
@@ -19,3 +19,10 @@
   * Al finalizar la práctica se muestra el tiempo total y el porcentaje de aciertos.
   * El diseño de la pantalla de resumen tiene colores cálidos y detalles de colmena/abeja.
   * El conteo de aciertos es correcto y solo considera la ronda principal, no la de corrección.
+
+* Como _usuario_ quiero poder _desafiar a otros jugadores a una partida de preguntas y respuestas por rondas para competir y comparar mis conocimientos_, obteniendo un resultado final de victoria, derrota o empate.
+  
+  * Un usuario tiene la chance de enviar un desafio a otro usuario.
+  * Un usuario tiene la posibilidad de aceptar un desafio recibido.
+  * Un usuario puede responder una cantidad de preguntas por ronda.
+  * El sistema tiene que calcular y mostrar el resultado final del desafio.
