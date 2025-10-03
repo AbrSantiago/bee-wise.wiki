@@ -1,6 +1,6 @@
 # Casos de uso
 
-<img width="806" height="575" alt="image" src="https://github.com/user-attachments/assets/22188380-5e11-4e66-af30-6da4cc55f8b3" />
+<img width="896" height="575" alt="image" src="https://github.com/user-attachments/assets/706b7428-8fa3-4bd0-b04f-7de17bfbba6a" />
 
 
 ## Nuevos
