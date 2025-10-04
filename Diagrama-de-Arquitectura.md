@@ -1,7 +1,7 @@
 # Arquitectura
 ## Caso de uso de ejemplo: Resolución de un ejercicio
 
-<img width="800" height="390" alt="image" src="https://github.com/user-attachments/assets/905b6932-ff1d-4f7d-b7ff-e77e5b6a8ab5" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/905b6932-ff1d-4f7d-b7ff-e77e5b6a8ab5" />
 
 
 ## Componentes
