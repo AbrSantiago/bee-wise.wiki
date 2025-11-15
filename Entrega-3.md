@@ -1,5 +1,6 @@
 # Casos de uso
-<img width="969" height="722" alt="entrega3" src="https://github.com/user-attachments/assets/afb19a4c-6d67-43e1-9074-472bc8ba2370" />
+
+<img width="969" height="633" alt="entrega3" src="https://github.com/user-attachments/assets/9ced69d1-b511-42f1-853b-c0829a01c657" />
 
 ## Nuevos
 
