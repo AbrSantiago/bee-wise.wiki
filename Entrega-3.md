@@ -2,7 +2,6 @@
 
 <img width="1006" height="525" alt="image" src="https://github.com/user-attachments/assets/904d0989-54fa-45a8-a82a-fd8b7aa33055" />
 
-
 ## Nuevos
 
 ### Level
